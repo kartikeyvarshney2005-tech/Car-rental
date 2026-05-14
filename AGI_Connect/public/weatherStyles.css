@@ -1,0 +1,141 @@
+/* * {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    color: #fff;
+    background-color: transparent;
+    
+} */
+
+.weatherwork #container {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background-image: url('https://plus.unsplash.com/premium_photo-1669809948017-518b5d800d73?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2VhdGhlcnxlbnwwfHwwfHx8MA%3D%3D');
+    display: flex;
+    background-position: center;
+    padding-bottom: 80px;
+}
+
+.weatherwork #container #location {
+    height: 60px;
+    width: 100%;
+    position: absolute;
+    left: 0%;
+    top: 11%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.weatherwork #container input {
+    height: 50px;
+    width: 300px;
+    margin: 0px 20px;
+    padding: 0 20px;
+    left: 0%;
+    border: none;
+    outline: none;
+    background: white;
+    font-size: 20px;
+    color: black;
+}
+
+.weatherwork #container input::placeholder {
+    color: #000000d0;
+}
+
+.weatherwork #container input[type="submit"] {
+    cursor: pointer;
+    width: 150px;
+    background: #000000d0;
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+}
+.weatherwork .phto{
+    height: 150px;
+    width: 150px;
+    position: absolute;
+    top: 35%;
+    left: 60%;
+    
+}
+
+.weatherwork #weatherCountry {
+    font-size: 40px;
+    position: absolute;
+    top: 37%;
+    margin-left: auto;
+    margin-right: 20%;
+}
+
+.weatherwork #temperature {
+    font-size: 45px;
+    position: absolute;
+    top: 45%;
+    left: 37%;
+}
+
+.weatherwork #temperature b {
+    color: red;
+}
+
+.weatherwork #weatherDescription {
+    font-size: 20px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 38%;
+    left: 60%;
+}
+
+.weatherwork #container ul {
+    position: absolute;
+    bottom: 17%;
+    left: auto;
+    right: auto;
+    margin-right: 20%;
+}
+
+.weatherwork #container ul li {
+    font-size: 20px;
+    margin: 20px 0;
+    list-style-type: none;
+    margin-right: 5rem;
+}
+
+.weatherwork .features
+{
+    justify-content: center;
+}
+
+.weatherwork .flexi
+{
+  background: #000000d0;
+  color: white;
+  padding: 2em;
+  border-radius: 30px;
+  width: 100%;
+  max-width: 700px;
+  height: 22rem;
+  margin: 1em;
+  margin-top: 16rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.weatherwork .h1
+{
+    margin-left: 28rem;
+    margin-top: 25rem;
+    font-size: 1.5rem;
+    font-family: "myFirstFont"; 
+}
+
+@font-face {
+    font-family: "myFirstFont"; 
+    src: url("fonts/ticking-timebomb-bb.regular.ttf"); 
+}

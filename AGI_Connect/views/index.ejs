@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmers' Project</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/navStyles.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/utility.css">
+    <link rel="stylesheet" href="/findingStyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+
+
+    <%- include("includes/nav.ejs") %>
+
+
+        <!-- About Us Section -->
+        <div class="container mt-5">
+            <h1 class="text-center">About Rashtriya Swayam Sevak Sangh (RSSS)</h1>
+            <p class="lead text-center">Rashtriya Swayam Sevak Sangh (RSSS) is a Hindu nationalist volunteer organization
+                in
+                India.</p>
+
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <h2>Our Commitment to Farmers</h2>
+                    <p>We believe in empowering farmers as the backbone of our nation. Through education, resources, and
+                        community support, we aim to uplift agriculturalists and ensure food security for all.</p>
+                    <p>Unity among farmers is essential for progress. Together, we can create a sustainable future that
+                        honors our rich agricultural heritage.</p>
+                    <a href="/farmer/about" class="btn btn-primary mt-3">Read More</a>
+                </div>
+                <div class="col-md-6">
+                    <h2>Our Pride</h2>
+                    <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.pexels.com/photos/2804327/pexels-photo-2804327.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                    class="d-block w-100" alt="Farmers working in the field">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.pexels.com/photos/1482101/pexels-photo-1482101.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                    class="d-block w-100" alt="Harvesting crops">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.pexels.com/photos/3066025/pexels-photo-3066025.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                                    class="d-block w-100" alt="Unity among farmers">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Farmer Corner -->
+
+
+
+        <div class="corner">
+            <h2>FARMERS' CORNER</h2>
+            <!-- <hr> -->
+
+
+            <div class="container mt-4">
+                <div class="row g-4"> <!-- Added g-4 for gap between columns -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">New Farmer Registration</h5>
+                                <p class="card-text">Register as a new farmer and join our community.</p>
+                                <a href="/farmer/registration" class="btn btn-primary">Register Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">E-KYC</h5>
+                                <p class="card-text">Complete your E-KYC for easy access to services.</p>
+                                <a href="#" class="btn btn-primary">Verify Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Know Your Status</h5>
+                                <p class="card-text">Check the status of your applications.</p>
+                                <a href="/farmer/status" class="btn btn-primary">Check Status</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Update Mobile Number</h5>
+                                <p class="card-text">Update your mobile number for better communication.</p>
+                                <a href="/farmer/mobileUpdate" class="btn btn-primary">Update Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Name Correction as per Aadhar</h5>
+                                <p class="card-text">Correct your name as per Aadhar details.</p>
+                                <a href="/farmer/nameUpdate" class="btn btn-primary">Correct Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Complaint Box</h5>
+                                <p class="card-text">Submit your complaints regarding services.</p>
+                                <a href="/farmer/complain" class="btn btn-primary">Submit Complaint</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Tenants Support</h5>
+                                <p class="card-text">Get support for tenant-related issues.</p>
+                                <a href="#" class="btn btn-primary">Get Support</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Apply for Loan</h5>
+                                <p class="card-text">Apply for loans to support your farming activities.</p>
+                                <a href="/farmer/loan" class="btn btn-primary">Apply Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Help Desk</h5>
+                                <p class="card-text">Have your queries solved here.</p>
+                                <a href="/farmer/helpDesk" class="btn btn-primary">Get Help</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Market info -->
+
+
+        <div class="market-info mt-5">
+            <div>
+                <h2 class="text-center">MARKET INFO</h2>
+                <input type="search" placeholder="Enter your District">
+            </div>
+            <!-- <hr> -->
+            <h2>Average Crop Rates</h2>
+
+
+            <div class="container">
+                <a href="/farmer/Mathura" class="card">
+                    <h3>Mathura</h3>
+                    <p>Click to view average crops' rates</p>
+                </a>
+                <a href="/farmer/Chhata" class="card">
+                    <h3>Chhata</h3>
+                    <p>Click to view average crops' rates</p>
+                </a>
+                <a href="/farmer/Goverdhan" class="card">
+                    <h3>Goverdhan</h3>
+                    <p>Click to view average crops' rates</p>
+                </a>
+                <a href="/farmer/Mant" class="card">
+                    <h3>Mant</h3>
+                    <p>Click to view average crops' rates</p>
+                </a>
+            </div>
+
+        </div>
+
+
+
+        <!-- Education -->
+
+
+        <div class="education">
+            <h2>EDUCATION</h2>
+            <!-- <hr> -->
+            <div class="wrapper container flex">
+                <a href="" class="eduCategory" id="crop">
+                    <div class="background">
+                        <img src="https://images.unsplash.com/photo-1498408040764-ab6eb772a145?q=80&w=1772&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>Crop Management</h3>
+                </a>
+                <a href="" class="eduCategory" id="soil">
+                    <div class="background">
+                        <img src="https://images.unsplash.com/photo-1519462568576-0c687427fb2e?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>Soil Health</h3>
+                </a>
+                <a href="" class="eduCategory" id="water">
+                    <div class="background">
+                        <img src="https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>Water Conservation</h3>
+                </a>
+                <a href="" class="eduCategory" id="pest">
+                    <div class="background">
+                        <img src="https://images.unsplash.com/photo-1688577985002-049d8059c022?q=80&w=1660&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>
+                        Pest and Disease Management
+                    </h3>
+                </a>
+                <a href="" class="eduCategory" id="market">
+                    <div class="background">
+                        <img src="https://plus.unsplash.com/premium_photo-1663100794696-6b7afa02016c?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>
+                        Market and Financial Literacy
+                    </h3>
+                </a>
+                <a href="" class="eduCategory" id="govt">
+                    <div class="background">
+                        <img src="https://plus.unsplash.com/premium_photo-1697730373168-254777738f53?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="">
+                    </div>
+                    <h3>
+                        Government Schemes
+                    </h3>
+                </a>
+            </div>
+        </div>
+
+
+        <!-- Sell your crops -->
+
+        <div class="sell container">
+            <h2>SELL YOUR CROPS</h2>
+
+            <main>
+                <form id="crop-upload-form" method="post" action="/farmer/home">
+                    <h2>Crop Details</h2>
+                    <label for="crop-type">Type of Crop:</label>
+                    <input type="text" id="crop-type" name="cropType" required>
+
+                    <label for="quantity">Quantity Available (kg/quintals):</label>
+                    <input type="number" id="quantity" name="quantity" required>
+
+                    <label for="harvest-date">Harvest Date:</label>
+                    <input type="date" id="harvest-date" name="harvestDate" required>
+
+                    <h2>Pricing Information</h2>
+                    <label for="price-per-unit">Price per Unit (₹):</label>
+                    <input type="number" id="price-per-unit" name="pricePerUnit" required>
+
+                    <label for="price-negotiable">Negotiable or Fixed Price:</label>
+                    <select id="price-negotiable" name="priceNegotiable" required>
+                        <option value="negotiable">Negotiable</option>
+                        <option value="fixed">Fixed</option>
+                    </select>
+
+                    <h2>Location of the Crop</h2>
+                    <label for="farm-location">Farm Location:</label>
+                    <input type="text" id="farm-location" name="farmLocation"
+                        placeholder="Village/Town, District, State" required>
+
+                    <h2>Certifications (if any)</h2>
+                    <label for="organic-certification">Organic Certification:</label>
+                    <input type="checkbox" id="organic-certification" name="organicCertification">
+
+                    <label for="quality-certificates">Quality Assurance Certificates:</label>
+                    <input type="checkbox" id="quality-certificates" name="qualityCertificates">
+
+                    <h2>Images of Crops</h2>
+                    <label for="crop-images">Upload Crop Images:</label>
+                    <input type="file" id="crop-images" name="cropImage" accept="image/*" multiple required>
+
+                    <h2>Contact Information</h2>
+                    <label for="farmer-name">Farmer's Name:</label>
+                    <input type="text" id="farmer-name" name="farmerName" required>
+
+                    <label for="contact-info">Phone Number / Email Address:</label>
+                    <input type="text" id="contact-info" name="contactInfo" required>
+
+                    <label for="communication-mode">Preferred Mode of Communication:</label>
+                    <select id="communication-mode" name="communicationMode" required>
+                        <option value="phone">Phone Call</option>
+                        <option value="whatsapp">WhatsApp</option>
+                        <option value="email">Email</option>
+                    </select>
+
+                    <label for="min-order-quantity">Minimum Order Quantity (if applicable):</label>
+                    <input type="number" id="min-order-quantity" name="minOrderQuantity">
+
+                    <button type="submit">Submit</button>
+                </form>
+            </main>
+
+
+        </div>
+
+
+        <!-- Find Buyers -->
+
+        <%- include("includes/findBuyer.ejs", {real, find}) %>
+
+
+        <%- include("includes/footer.ejs") %>
+
+
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <script>
+            var myCarousel = document.querySelector('#photoCarousel');
+            var carousel = new bootstrap.Carousel(myCarousel, {
+                interval: 3000, // Change image every second
+                wrap: true
+            });
+            let button = document.querySelector(".sell").querySelector("form").querySelector("button");
+            button.addEventListener("click", () => {
+                alert("You details has been submitted!");
+            })
+        </script>
+
+</body>
+
+</html>

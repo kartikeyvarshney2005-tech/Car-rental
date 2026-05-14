@@ -1,0 +1,93 @@
+/* body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+} */
+
+.knowing .container {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 500px;
+    max-width: 100%;
+    position: relative;
+    text-align: left;
+    margin-top: 80px;
+}
+
+.knowing .container .line {
+    border-top: 1px solid #333;
+    margin: 50px 0 20px;
+}
+
+.knowing .container .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.knowing .container .form-group label {
+    flex-shrink: 0;
+    width: 140px;
+    font-weight: bold;
+}
+
+.knowing .container .form-group input[type="text"] {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.knowing .container .captcha-group {
+    display: flex;
+    align-items: center;
+}
+
+.knowing .container .captcha-group img {
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background-color: #e0e0e0;
+}
+
+.knowing .container .btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+}
+
+.knowing .container .btn:hover {
+    background-color: #0056b3;
+}
+
+.knowing .container .btn-secondary {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #003366;
+    color: white;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.knowing .container .otp-info {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}

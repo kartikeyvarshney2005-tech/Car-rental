@@ -1,0 +1,41 @@
+.buyers {
+    width: 98.8vw;
+    margin-top: 50px;
+    padding: 80px;
+    background-color: lightgreen;
+    /* Light background for contrast */
+}
+.buyers h2{
+    color: #333;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif; /* Adding a font-family for better typography */
+    border-bottom: 2px solid #4CAF50; /* Underline effect */
+    padding-bottom: 10px; /* Space between text and underline */
+    margin-bottom: 50px;
+}
+
+.buyers .container .card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.2s;
+    width: 100%;
+    height: 100%;
+}
+.buyers .container .card:hover {
+    transform: scale(1.05);
+}
+.buyers .container .card-img-top {
+    position: relative;
+    /* top: -20px;
+    left: -20px; */
+
+    border-radius: 10px 10px 0 0;
+    /* height: 200px; */
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.buyers .container .card-title {
+    font-weight: bold;
+    color: #4CAF50;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Role Selection</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 98.8vh;
+    }
+
+    .heading {
+      font-size: 32px;
+      color: #4CAF50;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 200px;
+      height: 100px;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+
+    .farmer {
+      background-color: #dff0d8;
+      color: #4CAF50;
+    }
+
+    .farmer:hover {
+      background-color: #c8e6c9;
+      transform: scale(1.05);
+    }
+
+    .buyer {
+      background-color: #ffebcd;
+      color: #8B4513;
+    }
+
+    .buyer:hover {
+      background-color: #f5deb3;
+      transform: scale(1.05);
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="heading">Welcome! Choose Your Role to Continue</h1>
+    <a href="/farmer/home" class="card farmer">
+      <h2>I'm a Farmer</h2>
+    </a>
+    <a href="/buyer/home" class="card buyer">
+      <h2>I'm a Buyer</h2>
+    </a>
+    <div class="footer">Connecting Farmers and Buyers for a Better Future</div>
+  </div>
+</body>
+
+</html>

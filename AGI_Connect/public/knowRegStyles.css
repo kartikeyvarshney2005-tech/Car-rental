@@ -1,0 +1,85 @@
+.regNo .container {
+    margin-top: 80px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 500px;
+    max-width: 100%;
+    position: relative;
+    text-align: left;
+    margin-bottom: 80px;
+}
+
+.regNo .container .line {
+    border-top: 1px solid #333;
+    margin: 10px 0 20px;
+}
+
+.regNo .container .form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.regNo .container .form-group label {
+    flex-shrink: 0;
+    width: 120px;
+    font-weight: bold;
+}
+
+.regNo .container .form-group input[type="text"] {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.regNo .container .captcha-group {
+    display: flex;
+    align-items: center;
+}
+
+.regNo .container .captcha-group img {
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background-color: #e0e0e0;
+}
+
+.regNo .container .btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+}
+
+.regNo .container .btn:hover {
+    background-color: #0056b3;
+}
+
+.regNo .container .btn-secondary {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #003366;
+    color: white;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.regNo .container .search-by {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}

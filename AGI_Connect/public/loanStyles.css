@@ -1,0 +1,71 @@
+.mainwork header {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+.mainwork h1 {
+    margin: 0;
+}
+
+.mainwork h2 {
+    margin-top: 10px;
+    font-weight: normal;
+}
+
+.mainwork .container {
+    max-width: 600px;
+    margin: 80px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mainwork form {
+    display: flex;
+    flex-direction: column;
+}
+
+.mainwork label {
+    margin: 10px 0 5px;
+}
+
+.mainwork input,
+.mainwork select,
+.mainwork textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.mainwork button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.mainwork button:hover {
+    background-color: #45a049;
+}
+
+.mainwork footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+.mainwork a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+.mainwork a:hover {
+    text-decoration: underline;
+}

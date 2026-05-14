@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Weather website</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/navStyles.css">
+    <link rel="stylesheet" href="/footerStyles.css">
+    <link rel="stylesheet" href="/weatherStyles.css">
+    <link rel="stylesheet" href="/utility.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <%- include("includes/nav.ejs") %>
+
+    <div class="weatherwork">
+
+        <div id="container">
+            <div id="location">
+                <input type="text" id="country" placeholder="Country">
+                <input type="text" id="city" placeholder="City">
+                <input type="submit" id="check" value="Go">
+            </div>
+            <div class="phto">
+                <img src="https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/clouds.svg"
+                    alt="" id="tempIcon">
+            </div>
+            <div class="flexi">
+                <h2 id="weatherCountry">Cityname</h2>
+                <h2 id="temperature">0°<strong>C</strong></h2>
+                <h2 id="weatherDescription">Description</h2>
+                <ul>
+                    <div class="features">
+                        <li id="feelsLike">Feels Like 0°C</li>
+                        <li id="humidity">Humidity 0</li>
+                        <li id="longitude">Longitude 0</li>
+                        <li id="latitude">Latitude 0</li>
+                    </div>
+                </ul>
+                <div class="h1">Done by Shailesh</div>
+            </div>
+        </div>
+    </div>
+
+
+    <%- include("includes/footer.ejs") %>
+
+    <script>
+        let country = document.querySelector("#country");
+        let city = document.querySelector("#city");
+        let check = document.querySelector("#check");
+        let tempIcon = document.querySelector("#tempIcon");
+        let weatherCountry = document.querySelector("#weatherCountry");
+        let temperature = document.querySelector("#temperature");
+        let weatherDescription = document.querySelector("#weatherDescription");
+        let feelsLike = document.querySelector("#feelsLike");
+        let humidity = document.querySelector("#humidity");
+        let longitude = document.querySelector("#longitude");
+        let latitude = document.querySelector("#latitude");
+
+        check.addEventListener("click", () => {
+            let key = `bd4ea33ecf905116d12af172e008dbae`;
+            let url = `https://api.openweathermap.org/data/2.5/weather?q=${city.value},${country.value}&lang=en&units=metric&appid=${key}`;
+
+            fetch(url).then(response => {
+                return response.json();
+            }).then(data => {
+                console.log(data);
+                weatherCountry.innerText = `${data.name} / ${data.sys.country}`;
+                temperature.innerHTML = `${data.main.temp}°<b>C</b>`;
+                // document.body.style.backgroundImage ="url('https://source.unsplash.com/1600x900/?" + "')";
+                document.body.style.backgroundImage = "url('https://images.unsplash.com/photo-1495757450029-09dbedacbc36?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D/?" + "')";
+                data.weather.forEach(items => {
+                    weatherDescription.innerText = items.description;
+                    if (items.id < 250) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/storm.svg`;
+                    } else if (items.id < 350) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/drizzle.svg`;
+                    } else if (items.id < 550) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/snow.svg`;
+                    } else if (items.id < 650) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/rain.svg`;
+                    } else if (items.id < 800) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/atmosphere.svg`;
+                    } else if (items.id === 800) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/sun.svg`;
+                    } else if (items.id > 800) {
+                        tempIcon.src = `https://raw.githubusercontent.com/Mithesh14/Weather-website/4ab822963d0d01da83d4f0ff47653aeb7f9aed48/tempicons/clouds.svg`;
+                    }
+                })
+
+                feelsLike.innerText = `Feels Like ${data.main.feels_like}°C`;
+
+                humidity.innerText = `Humidity ${data.main.humidity}`;
+                latitude.innerText = `Latitude ${data.coord.lat}`;
+                longitude.innerText = `Latitude ${data.coord.lon}`;
+
+            })
+            country.value = "";
+            city.value = "";
+        })
+    </script>
+</body>
+
+</html>

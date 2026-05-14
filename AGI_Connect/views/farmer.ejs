@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Listings</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #4CAF50;
+            font-size: 36px;
+        }
+
+        .header p {
+            color: #888;
+            font-size: 16px;
+        }
+
+        .card-container {
+            margin: auto;
+            width: 84%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 50px;
+            padding: 10px;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            transition: transform 0.2s ease;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin: 4px 0;
+        }
+
+        .card .price {
+            color: #4CAF50;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .contact-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: #4CAF50;
+            color: white;
+            padding: 8px 0;
+            margin-top: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .contact-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="header">
+        <h1>Available Crops for Sale</h1>
+        <p>Browse through the crops listed by our farmers</p>
+    </div>
+    <div class="card-container">
+        <!-- Example Card -->
+        <% for(farmer of farmers) { %>
+            <div class="card">
+                <!-- <img src="https://plus.unsplash.com/premium_photo-1664303828953-3e8ef4ac44e2?q=80&w=1771&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Crop Image"> -->
+                <img src="https://plus.unsplash.com/premium_photo-1664303828953-3e8ef4ac44e2?q=80&w=1771&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                <h2>Crop Type: <%= farmer.cropType %>
+                </h2>
+                <p><strong>Farmer:</strong>
+                    <%= farmer.farmerName %>
+                </p>
+                <p><strong>Phone:</strong> +91-<%= farmer.contactInfo %>
+                </p>
+                <p><strong>Quantity:</strong>
+                    <%= farmer.quantity %> kg
+                </p>
+                <p><strong>Harvest Date:</strong>
+                    <%= farmer.harvestDate %>
+                </p>
+                <p><strong>Price per Unit:</strong> ₹<%= farmer.pricePerUnit %> (<%= farmer.priceNegotiable %>)</p>
+                <p><strong>Farm Location:</strong>
+                    <%= farmer.farmLocation %>
+                </p>
+                <p class="price">Minimum Order: <%= farmer.minOrderQuantity %>kg</p>
+                <a href="tel:+919876543210" class="contact-btn">Contact Farmer</a>
+            </div>
+            <% } %>
+
+                <!-- Add more cards dynamically -->
+    </div>
+
+</body>
+
+</html>

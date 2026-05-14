@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know Your Registration Number</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/navStyles.css">
+    <link rel="stylesheet" href="/footerStyles.css">
+    <link rel="stylesheet" href="/knowRegStyles.css">
+    <link rel="stylesheet" href="/utility.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <%- include("includes/nav.ejs") %>
+
+        <div class="regNo">
+
+            <div class="container">
+                <a href="/farmer/home" class="btn-secondary">Back</a>
+                <h3>KNOW YOUR REGISTRATION NUMBER</h3>
+                <div class="line"></div>
+
+                <div class="search-by">
+                    <label>Search By</label>
+                    <input type="radio" id="mobileRadio" name="searchBy" value="mobile" checked
+                        onclick="toggleInput('mobile')">
+                    <label for="mobileRadio">Mobile Number</label>
+                    <input type="radio" id="aadharRadio" name="searchBy" value="aadhar" onclick="toggleInput('aadhar')">
+                    <label for="aadharRadio">Aadhaar Number</label>
+                </div>
+
+                <div class="form-group">
+                    <label id="inputLabel" for="inputField">Mobile Number</label>
+                    <input type="text" id="inputField" placeholder="Enter Mobile No." required>
+                </div>
+
+                <div class="form-group captcha-group">
+                    <img src="captcha.png" alt="Captcha" width="100" height="40">
+                    <input type="text" placeholder="Captcha" required>
+                    <button class="btn" onclick="refreshCaptcha()">⟳</button>
+                </div>
+
+                <button class="btn" style="width: 100%; margin-top: 10px;">Get Mobile OTP</button>
+            </div>
+        </div>
+
+
+        <%- include("includes/footer.ejs") %>
+
+
+            <script>
+                function toggleInput(type) {
+                    const inputLabel = document.getElementById('inputLabel');
+                    const inputField = document.getElementById('inputField');
+
+                    if (type === 'mobile') {
+                        inputLabel.innerText = 'Mobile Number';
+                        inputField.placeholder = 'Enter Mobile No.';
+                        inputField.value = ''; // clear input field
+                    } else if (type === 'aadhar') {
+                        inputLabel.innerText = 'Aadhaar Number';
+                        inputField.placeholder = 'Enter Aadhaar No.';
+                        inputField.value = ''; // clear input field
+                    }
+                }
+
+                function refreshCaptcha() {
+                    alert("Refreshing captcha...");
+                }
+            </script>
+</body>
+
+</html>

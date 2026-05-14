@@ -1,0 +1,106 @@
+.work {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.work h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    font-size: 2em;
+    margin-bottom: 50px;
+    width: 98.8vw;
+    height: 100px;
+}
+
+.buyer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.buyer-container .buyer-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+    position: relative;
+}
+
+.buyer-container .buyer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.buyer-container .buyer-card h3 {
+    color: #007bff;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.buyer-container .buyer-card p {
+    color: #555;
+    font-size: 1em;
+    margin: 8px 0;
+}
+
+.buyer-container .rate {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #28a745;
+}
+
+.buyer-container .info-group {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+.buyer-container .info-group span {
+    font-weight: bold;
+    color: #555;
+}
+
+.buyer-container .profile-button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.buyer-container .profile-button:hover {
+    background-color: #0056b3;
+}
+
+.buyer-container .badge {
+    background-color: #28a745;
+    color: #fff;
+    font-size: 0.9em;
+    padding: 5px 10px;
+    border-radius: 12px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.buyer-container .rating {
+    color: #ffc107;
+    font-weight: bold;
+}

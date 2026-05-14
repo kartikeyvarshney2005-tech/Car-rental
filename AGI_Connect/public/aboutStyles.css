@@ -1,0 +1,77 @@
+.about h1, .about h2 {
+    color: #28a745;
+}
+
+.about p, .about ul {
+    color: white;
+}
+
+.about ul {
+    list-style-type: square;
+    margin: 10px 0;
+    padding-left: 20px;
+} */
+/* Background image for the header section */
+
+/* Background image for the header section */
+header {
+    background-image: url('https://media.gettyimages.com/id/1402225385/photo/close-up-shot-of-girl-hands-sowing-paddy-plants.jpg?s=612x612&w=0&k=20&c=jk2F7ja5z8VzTLaUlCqv7TAV7FVLT0SBvwwPEDwsoQ0=');
+    background-size: cover; /* Cover the entire area */
+    background-position: center; /* Center the image */
+    height: 500px; /* Set the height of the section */
+    color: rgb(161, 6, 6); /* Set text color to contrast the background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Adjust the text style in the header */
+header h1 {
+    font-size: 3em;
+    margin: 0;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background for text readability */
+    border-radius: 10px;
+}
+
+header p {
+    font-size: 1.5em;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 700px;
+}
+
+/* Background image for the About section */
+.about {
+    background-image: url('https://media.gettyimages.com/id/1402225385/photo/close-up-shot-of-girl-hands-sowing-paddy-plants.jpg?s=612x612&w=0&k=20&c=jk2F7ja5z8VzTLaUlCqv7TAV7FVLT0SBvwwPEDwsoQ0=');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.about h1, .about h2 {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.about p {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.about ul {
+    list-style-type: square;
+    padding-left: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    padding: 10px;
+}

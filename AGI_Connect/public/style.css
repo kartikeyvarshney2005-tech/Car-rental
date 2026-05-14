@@ -1,0 +1,311 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.bot{
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 2;
+
+}
+
+h1,h2 {
+    color: #343a40;
+}
+
+.list-group-item {
+    background-color: #e9ecef;
+}
+
+.list-group-item:hover {
+    background-color: #ced4da;
+}
+
+.carousel-inner img {
+    height: 300px;
+    /* Set a fixed height for the carousel images */
+    object-fit: cover;
+    /* Ensures the image covers the area without distortion */
+}
+
+
+/* Farmers' Corner */
+
+.corner {
+    margin-top: 50px;
+    padding: 80px;
+    background-color: lightgreen;
+}
+.corner h2{
+    color: #333;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif; /* Adding a font-family for better typography */
+    border-bottom: 2px solid #4CAF50; /* Underline effect */
+    padding-bottom: 10px; /* Space between text and underline */
+    margin-bottom: 50px;
+}
+
+.card {
+    border: 1px solid #007bff;
+    /* Bootstrap primary color */
+    border-radius: 10px;
+    transition: transform 0.2s;
+    padding: 20px;
+    /* Add padding inside the card */
+    height: 200px;
+    /* Set a fixed height for all cards */
+    display: flex;
+    /* Use flexbox to align content */
+    flex-direction: column;
+    /* Stack children vertically */
+    justify-content: space-between;
+    /* Space out children evenly */
+}
+
+.card:hover {
+    transform: scale(1.05);
+    /* Slightly scale the card */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    /* Add a shadow effect on hover */
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #555;
+    flex-grow: 1;
+    /* Allow text to grow and take available space */
+}
+
+.card a {
+    align-self: flex-end;
+    /* Align the button to the bottom */
+}
+
+.row.g-4 {
+    margin-top: 20px;
+    /* Add top margin to the row */
+}
+
+
+
+
+/* MArket info */
+
+
+
+
+.market-info {
+    background-color: #f8f9fa;
+    /* Light background for contrast */
+    margin-top: 50px;
+    padding: 80px;
+}
+
+.market-info > div:first-child {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    color: #333;
+    /* margin-top: 20px; */
+    font-family: 'Arial', sans-serif; /* Adding a font-family for better typography */
+    border-bottom: 2px solid #4CAF50; /* Underline effect */
+    padding-bottom: 10px; /* Space between text and underline */
+    margin-bottom: 50px;
+}
+
+.market-info > div:first-child h2{
+    width: 219px;
+}
+
+.market-info div:first-child input {
+    width: 60%;
+    padding-left: 15px;
+}
+
+
+.market-info>h2 {
+    text-decoration: underline;
+}
+
+
+.market-info .container {
+    width: 70%;
+    display: flex;
+    gap: 20px;
+    margin: 80px auto;
+}
+
+.market-info .container .card {
+    text-decoration: none;
+    width: 200px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.market-info .container .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.market-info .container .card h3 {
+    color: #333;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.market-info .container .card p {
+    color: #666;
+}
+
+.market-info .container .rate-display {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #007bff;
+}
+
+/* Education */
+
+
+
+.education {
+    margin-top: 50px;
+    padding: 80px;
+    background-color: lightgreen;
+    /* Light background for contrast */
+
+}
+
+.education .wrapper {
+    display: flex;
+    width: 84vw;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    row-gap: 50px;
+    padding-bottom: 80px;
+}
+.education h2{
+    color: #333;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif; /* Adding a font-family for better typography */
+    border-bottom: 2px solid #4CAF50; /* Underline effect */
+    padding-bottom: 10px; /* Space between text and underline */
+    margin-bottom: 50px;
+}
+
+.education .wrapper .eduCategory {
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    color: black;
+}
+
+.education .wrapper .eduCategory:hover {
+    transform: scale(1.05);
+    /* Slightly scale the category box */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    /* Add a shadow effect on hover */
+}
+
+.education .wrapper .eduCategory .background {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    border-radius: inherit;
+}
+
+
+/* Sell your crops */
+
+
+.sell {
+    margin-top: 80px;
+}
+
+.sell main {
+    padding: 30px;  /* Increased padding */
+    max-width: 800px;  /* Increased max-width for a wider form */
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Enhanced box shadow */
+}
+
+.sell h2 {
+    color: #333;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif; /* Adding a font-family for better typography */
+    border-bottom: 2px solid #4CAF50; /* Underline effect */
+    padding-bottom: 10px; /* Space between text and underline */
+}
+
+.sell label {
+    display: inline-block; /* Change from block to inline-block */
+    width: 30%; /* Set a fixed width for labels */
+    margin: 10px 0 5px; /* Keep existing margins */
+    vertical-align: top; /* Align labels to the top of the input fields */
+    font-weight: bold; /* Bold labels for better visibility */
+}
+
+.sell input[type="text"],
+.sell input[type="number"],
+.sell input[type="date"],
+.sell select,
+.sell input[type="file"] {
+    width: 65%; /* Adjust width to leave space for labels */
+    padding: 12px;  /* Increased padding for better usability */
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px; /* Slightly more rounded corners */
+    box-sizing: border-box;
+    transition: border-color 0.3s; /* Smooth transition for border color */
+}
+
+.sell input[type="text"]:focus,
+.sell input[type="number"]:focus,
+.sell input[type="date"]:focus,
+.sell select:focus {
+    border-color: #4CAF50; /* Change border color on focus */
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5); /* Light shadow on focus */
+}
+
+.sell input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.sell button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px;  /* Increased button padding */
+    border: none;
+    border-radius: 6px; /* More rounded corners */
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+.sell button:hover {
+    background-color: #45a049; /* Darker green on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Shadow on hover */
+}
+
+/* Optional: Add a subtle background color to the entire form */
+.sell main {
+    background-color: #f9f9f9; /* Light grey background for the form */
+}
+

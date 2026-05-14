@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisaan Schemes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/utility.css">
+    <link rel="stylesheet" href="/schemesStyles.css">
+    <link rel="stylesheet" href="/navStyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <%- include('includes/nav.ejs') %>
+
+    <div class="schemesWork">
+
+        <header class="header">
+            <h1 style="color: white;">Kisaan Schemes</h1>
+            <input type="text" id="searchBar" placeholder="Search for a scheme..." onkeyup="filterSchemes()">
+        </header>
+        <main class="scheme-container container" id="schemeContainer">
+            <div class="scheme-card">
+                <h2>PM-KISAN</h2>
+                <p>Pradhan Mantri Kisan Samman Nidhi provides ₹6,000 per year to farmers.</p>
+            </div>
+            <div class="scheme-card">
+                <h2>Kisan Credit Card (KCC)</h2>
+                <p>Offers credit for agriculture and allied activities at low interest rates.</p>
+            </div>
+            <div class="scheme-card">
+                <h2>Soil Health Card</h2>
+                <p>Promotes balanced fertilization and improves soil productivity.</p>
+            </div>
+            <div class="scheme-card">
+                <h2>PMFBY</h2>
+                <p>Pradhan Mantri Fasal Bima Yojana provides crop insurance coverage.</p>
+            </div>
+            <!-- Add more schemes as needed -->
+        </main>
+        <footer class="footer">
+            <p>&copy; 2024 Kisaan Project. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <%- include('includes/footer.ejs') %>
+
+
+    <script>
+        const schemes = [
+            { title: "PM-KISAN", description: "Pradhan Mantri Kisan Samman Nidhi provides ₹6,000 per year to farmers." },
+            { title: "Kisan Credit Card (KCC)", description: "Offers credit for agriculture and allied activities at low interest rates." },
+            { title: "Soil Health Card", description: "Promotes balanced fertilization and improves soil productivity." },
+            { title: "PMFBY", description: "Pradhan Mantri Fasal Bima Yojana provides crop insurance coverage." },
+        ];
+
+        // Function to render the page
+        function renderPage() {
+            const root = document.getElementById("root");
+
+            // Header Section
+            const header = document.createElement("header");
+            header.className = "header";
+            header.innerHTML = `
+        <h1>Kisaan Schemes</h1>
+        <input type="text" id="searchBar" placeholder="Search for a scheme..." onkeyup="filterSchemes()">
+    `;
+            root.appendChild(header);
+
+            // Scheme Container
+            const schemeContainer = document.createElement("main");
+            schemeContainer.className = "scheme-container";
+            schemeContainer.id = "schemeContainer";
+
+            // Add scheme cards
+            schemes.forEach(scheme => {
+                const card = document.createElement("div");
+                card.className = "scheme-card";
+                card.innerHTML = `
+            <h2>${scheme.title}</h2>
+            <p>${scheme.description}</p>
+        `;
+                schemeContainer.appendChild(card);
+            });
+
+            root.appendChild(schemeContainer);
+
+            // Footer Section
+            const footer = document.createElement("footer");
+            footer.className = "footer";
+            footer.innerHTML = "&copy; 2024 Kisaan Project. All rights reserved.";
+            root.appendChild(footer);
+        }
+
+        // Function to filter schemes
+        function filterSchemes() {
+            const searchQuery = document.getElementById("searchBar").value.toLowerCase();
+            const schemeCards = document.querySelectorAll(".scheme-card");
+
+            schemeCards.forEach(card => {
+                const title = card.querySelector("h2").textContent.toLowerCase();
+                const description = card.querySelector("p").textContent.toLowerCase();
+
+                if (title.includes(searchQuery) || description.includes(searchQuery)) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+
+        // Render the page on load
+        renderPage();
+    </script>
+
+</body>
+
+</html>

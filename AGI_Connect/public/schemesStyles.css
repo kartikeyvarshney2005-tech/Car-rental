@@ -1,0 +1,63 @@
+.schemesWork{
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+.schemesWork .header {
+    /* background-color: #4caf50; */
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.schemesWork .header input {
+    margin-top: 10px;
+    padding: 10px;
+    width: 80%;
+    border: none;
+    border-radius: 5px;
+}
+
+.schemesWork .scheme-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+    width: 85%;
+}
+
+.schemesWork .scheme-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.3s;
+    height: 180px;
+}
+
+.schemesWork .scheme-card:hover {
+    transform: translateY(-10px);
+}
+
+.schemesWork .scheme-card h2 {
+    margin-top: 0;
+    color: #4caf50;
+}
+
+.schemesWork .scheme-card p {
+    margin: 10px 0 0;
+    line-height: 1.6;
+}
+
+.schemesWork .footer {
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: absolute;
+    bottom: -10px;
+    width: 100%;
+}

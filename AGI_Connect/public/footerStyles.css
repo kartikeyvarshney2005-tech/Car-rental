@@ -1,0 +1,17 @@
+footer {
+    background-color: #343a40; /* Dark background */
+    color: white; /* White text */
+}
+
+footer a {
+    color: white; /* White links */
+    transition: color 0.3s; /* Smooth color transition */
+}
+
+footer a:hover {
+    color: #007bff; /* Change link color on hover */
+}
+
+footer hr {
+    margin: 20px 0; /* Space above and below the horizontal rule */
+}
